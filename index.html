@@ -11,104 +11,133 @@
 <body>
 
   <header class="header">
-   <div class="bg-container"> <a href="#" class="logo"><img class="img_logo" src="./IMGS/Gemini_Generated_Image_e64jo4e64jo4e64j.png" alt="logo"width='50px'><div class="an"><strong>Vibeo</strong></div></a> </div>
-<nav class="nav">
+   <div class="bg-container"> 
+    <a href="#" class="logo">
+        <img class="img_logo"  width='50' 
+        src="./IMGS/Gemini_Generated_Image_e64jo4e64jo4e64j.png" alt="logo" >
+       
+        <div class="an">
+            <strong>Vibeo</strong></div></a> 
+
+            <nav class="nav">
     <a class="navh" href="#">Главна</a>
     <a class="navh" href="#">Шортс</a>
     <a class="navh" href="#">Підписки</a>
   </nav>
-    <button class="open-btn" onclick="openModal()">Відкрити профіль</button>
+<button class="open-btn" onclick="document.querySelector('.modal-bg').classList.add('show')">
+    👤 Мій профіль
+</button>
 
-  <div class="modal-overlay" id="modal">
+<div class="modal-bg" onclick="if(event.target === this) this.classList.remove('show')">
     <div class="modal">
-      <div class="modal-header">
-        <button class="close-btn" onclick="closeModal()">×</button>
-        <div class="avatar" id="avatar">🦊</div>
-      </div>
+        <button class="close" onclick="document.querySelector('.modal-bg').classList.remove('show')">×</button>
 
-      <div class="modal-body">
-        <div class="username" id="username">Loading...</div>
-        <div class="status" id="status">
-          <span class="status-dot"></span>
-          <span id="status-text">Онлайн</span>
+        <div class="avatar">👨‍💻</div>
+        <h2>Alex Morgan</h2>
+        <p class="username">@alex_morgan</p>
+        <span class="level">⭐ LEVEL 42</span>
+
+        <div class="xp">
+            <div class="xp-info">
+                <span>Experience</span>
+                <span>8450 / 10000 XP</span>
+            </div>
+            <div class="progress"><div></div></div>
         </div>
 
         <div class="stats">
-          <div class="stat-card">
-            <div class="stat-value" id="stat-posts">0</div>
-            <div class="stat-label">Пости</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-followers">0</div>
-            <div class="stat-label">Підписники</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-likes">0</div>
-            <div class="stat-label">Лайки</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-friends">0</div>
-            <div class="stat-label">Друзі</div>
-          </div>
+            <div class="stat">
+                <span>👁️</span>
+                <h3 id="views">12,450</h3>
+                <p>Перегляди</p>
+            </div>
+            <div class="stat">
+                <span>🔥</span>
+                <h3 id="days">128</h3>
+                <p>Днів активності</p>
+            </div>
+            <div class="stat">
+                <span>💬</span>
+                <h3 id="messages">3,842</h3>
+                <p>Повідомлення</p>
+            </div>
+            <div class="stat">
+                <span>🏆</span>
+                <h3 id="points">9,650</h3>
+                <p>Бали</p>
+            </div>
         </div>
 
-        <div class="level-bar">
-          <div class="level-info">
-            <span>Рівень <strong id="level">1</strong></span>
-            <span id="xp-text">0 / 100 XP</span>
-          </div>
-          <div class="progress">
-            <div class="progress-fill" id="progress"></div>
-          </div>
+        <div class="activity">
+            <h4>📊 Активність за тиждень</h4>
+            <div class="chart">
+                <i style="height:40%"></i>
+                <i style="height:75%"></i>
+                <i style="height:55%"></i>
+                <i style="height:90%"></i>
+                <i style="height:65%"></i>
+                <i style="height:100%"></i>
+                <i style="height:45%"></i>
+            </div>
+            <div class="days">
+                <span>ПН</span><span>ВТ</span><span>СР</span>
+                <span>ЧТ</span><span>ПТ</span><span>СБ</span><span>НД</span>
+            </div>
         </div>
-      </div>
+
+        <div class="achievements">
+            <span>🚀</span>
+            <span>🔥</span>
+            <span>💎</span>
+            <span>👑</span>
+        </div>
     </div>
-  </div>
-  </header>
+</div>
+</div></header>
 
-<menu>
+<main>
     <div class="menu-container">
         <iframe class="menu-container" width="400" height="200" src="https://www.youtube.com/embed/66_r-7t3ot0" title="✅Нашли ЗАБРОШЕННЫЙ НОЧНОЙ КЛУБ 🌙 Укусила летучая мышь 🦇 Как тусят Клаберы 🚴‍♀️ Паттая, Таиланд" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <iframe width="400" height="200" src="https://www.youtube.com/embed/bU8emuzp2BI" title="4 Pros vs 1000 Players" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <iframe width="400" height="200" src="https://www.youtube.com/embed/sQ8NuLzN9Dk" title="Тюрьма строгого режима" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <iframe width="400" height="200"src="https://www.youtube.com/embed/6C-xmYnZ_Rc" title="Drive Around Earth In Lamborghini, Keep It!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/4YYlsWBrcNg" title="ЕСЛИ БЫ СТРАХА НЕ СУЩЕСТВОВАЛО" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
- <iframe width="400" height="200" src="https://www.youtube.com/embed/cmGMlzXlbUQ" title="Я приготував стейк за допомогою блискавки" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/s-MKhffuPzM" title="✅Самодельная Wi-Fi пушка 🚀 Мощная антенна для ВайФай сигнала своими руками" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/LNmUcudFCF8" title="I Tried Storm Camping in a Tiny Car" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/4dvsj3xdl_0" title="100 000 ЛИТРОВ СЛОНОВЬЕЙ ЗУБНОЙ ПАСТЫ УНИЧТОЖИЛИ ДОМ!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/F3PkyRZFB-8" title="Як ми Крило Літака розпилили на шматки ..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/N5gZz6M0QZM" title="Эта игра - ВИРУС, она ВЗЛОМАЕТ ТВОЙ ПК - Julian &amp; Friends" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/xsoG0vbJisQ" title="ИСПУГАЛСЯ - ЗАДОНАТИЛ 500$" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/lKm3-j4vn18" title="&quot;В этих джунглях кто-то есть...&quot;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/kVldc5VE1Ic" title="ПЕРЕВАЛ ДЯТЛОВА - MINECRAFT ФИЛЬМ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/PyV4KLZ0Gf0" title="7 ДНЕЙ В ЛЕСУ БЕЗ НИЧЕГО" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/NGYNxXrLoVo" title="АНТИ-ГРИФЕР ШОУ: ПРИКЛЮЧЕНИЕ С ДУРОЧКАМИ И ДЕБИЛАМИ! ТРОЛЛИНГ В МАЙНКРАФТ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/1u-jamdlQfY" title="это печально..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/hkzMaRLIIzI" title="Баря, бабушка..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/zyfHMFJAyA0" title="Антонина Ивановна Уральская (Оригинал)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/9HCxUeGgUbo" title="ЭПИЧНЫЙ ТРЕЙЛЕР КАНАЛА А4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/dPhVbPC_r_Q" title="ЩО ВИ НЕ ЗНАЛИ ПРО GTA 5?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/mjq9gHB52CQ" title="РЕЦЕПТ КЕКСА" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/pTvksN0jlSY" title="проааоосс" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/lGchchvhRbs" title="палиция пабег и наркотейки" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/JUyc4iy3mWw" title="IMG 4079" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/szWfDDUJGU0" title="УБЕРИ ТЕЛЕФОН ОРИГИНАЛ МЕМА ИЗ ТТ | КАМЕРА ДЕВУШКИ |" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/PChSnO5ySmo" title="Витя, газ отпусти! Уроки вождения для Вити приколы" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/3kYjdPE0It4" title="АНТИ-ГРИФЕР ШОУ! l НЕРВНЫЙ КАРАПУЗИК ОБМАНЫВАЕТ НА ИГРОВЫЕ ДЕНЬГИ, ПРИКОЛЫ МАЙНКРАФТ l #51" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/3lG1beLxN0g" title="СПРЯТАЛ МИЛЛИОН В 1000 БУРГЕРОВ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/1m__2BxZiwk" title="T2x2 ИГРАЕТ в ХОРРОР МОД в МАЙНКРАФТЕ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/Kq7hPKXCYNw" title="Я Переночевал в Лесу М@ньяков и У6ийц" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/Tx8-JyzSJPw" title="✅ДОМ на ДЕРЕВЕ на НЕОБИТАЕМОМ ОСТРОВЕ ГОТОВ 🔥 ОГНЕННАЯ БАНЯ 🔥 Выживание в джунглях среди океана" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="400" height="200" src="https://www.youtube.com/embed/m8a63oxdup4" title="Я Затроллил Стримера МОДОМ на ЦУНАМИ в Майнкрафт..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe  width="400" height="200"  src="https://www.youtube.com/embed/bU8emuzp2BI" title="4 Pros vs 1000 Players" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe  width="400" height="200"  src="https://www.youtube.com/embed/sQ8NuLzN9Dk" title="Тюрьма строгого режима" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe  width="400"  height="200"  src="https://www.youtube.com/embed/6C-xmYnZ_Rc" title="Drive Around Earth In Lamborghini, Keep It!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/4YYlsWBrcNg" title="ЕСЛИ БЫ СТРАХА НЕ СУЩЕСТВОВАЛО" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ <iframe  width="400" height="200"   src="https://www.youtube.com/embed/cmGMlzXlbUQ" title="Я приготував стейк за допомогою блискавки" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/s-MKhffuPzM" title="✅Самодельная Wi-Fi пушка 🚀 Мощная антенна для ВайФай сигнала своими руками" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/LNmUcudFCF8" title="I Tried Storm Camping in a Tiny Car" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/4dvsj3xdl_0" title="100 000 ЛИТРОВ СЛОНОВЬЕЙ ЗУБНОЙ ПАСТЫ УНИЧТОЖИЛИ ДОМ!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/F3PkyRZFB-8" title="Як ми Крило Літака розпилили на шматки ..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/N5gZz6M0QZM" title="Эта игра - ВИРУС, она ВЗЛОМАЕТ ТВОЙ ПК - Julian &amp; Friends" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/xsoG0vbJisQ" title="ИСПУГАЛСЯ - ЗАДОНАТИЛ 500$" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"   src="https://www.youtube.com/embed/lKm3-j4vn18" title="&quot;В этих джунглях кто-то есть...&quot;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/kVldc5VE1Ic" title="ПЕРЕВАЛ ДЯТЛОВА - MINECRAFT ФИЛЬМ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/PyV4KLZ0Gf0" title="7 ДНЕЙ В ЛЕСУ БЕЗ НИЧЕГО" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/NGYNxXrLoVo" title="АНТИ-ГРИФЕР ШОУ: ПРИКЛЮЧЕНИЕ С ДУРОЧКАМИ И ДЕБИЛАМИ! ТРОЛЛИНГ В МАЙНКРАФТ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/1u-jamdlQfY" title="это печально..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/hkzMaRLIIzI" title="Баря, бабушка..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/zyfHMFJAyA0" title="Антонина Ивановна Уральская (Оригинал)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/9HCxUeGgUbo" title="ЭПИЧНЫЙ ТРЕЙЛЕР КАНАЛА А4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/dPhVbPC_r_Q" title="ЩО ВИ НЕ ЗНАЛИ ПРО GTA 5?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/mjq9gHB52CQ" title="РЕЦЕПТ КЕКСА" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/pTvksN0jlSY" title="проааоосс" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/lGchchvhRbs" title="палиция пабег и наркотейки" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/JUyc4iy3mWw" title="IMG 4079" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/szWfDDUJGU0" title="УБЕРИ ТЕЛЕФОН ОРИГИНАЛ МЕМА ИЗ ТТ | КАМЕРА ДЕВУШКИ |" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/PChSnO5ySmo" title="Витя, газ отпусти! Уроки вождения для Вити приколы" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"  src="https://www.youtube.com/embed/I8qi9Pl4-DY" title="КОРСАР 500000☠️ в МАШИНЕ☢️ Самая Мощная Петарда на YouTube🧨" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/3lG1beLxN0g" title="СПРЯТАЛ МИЛЛИОН В 1000 БУРГЕРОВ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/1m__2BxZiwk" title="T2x2 ИГРАЕТ в ХОРРОР МОД в МАЙНКРАФТЕ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/Kq7hPKXCYNw" title="Я Переночевал в Лесу М@ньяков и У6ийц" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/Tx8-JyzSJPw" title="✅ДОМ на ДЕРЕВЕ на НЕОБИТАЕМОМ ОСТРОВЕ ГОТОВ 🔥 ОГНЕННАЯ БАНЯ 🔥 Выживание в джунглях среди океана" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe  width="400"  height="200"    src="https://www.youtube.com/embed/m8a63oxdup4" title="Я Затроллил Стримера МОДОМ на ЦУНАМИ в Майнкрафт..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-</menu>
+</main>
 <footer>
-  <div class="footer-container"> <a href="#" class="logo"><img class="img_logo-footer" src="./IMGS/Gemini_Generated_Image_e64jo4e64jo4e64j.png" alt="logo"width='50px'><div class="an-footer"><strong>Vibeo</strong></div></a>
+  <div class="footer-container"> <a href="#" class="logo"><img  width='50' class="img_logo-footer" src="./IMGS/Gemini_Generated_Image_e64jo4e64jo4e64j.png" alt="logo"><div class="an-footer"><strong>Vibeo</strong></div></a>
 <p class="text-footer">Переглядайте відео в нас.</p>
 <p class="textsecond-footer">Легши доступ до ютубу</p>
 </div>
 </footer>
 </body>
-<script src="./index.js"></script>
+<link rel="stylesheet" href="./index.js">
 </html>
